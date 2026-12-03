@@ -34,7 +34,7 @@
 
 # \- Sprawdzimy, w jakich walutach wystawiono faktury. Kwoty w euro przeliczymy po kursie 4,30 zł za 1 EUR.
 
-# \- Do przewidywania opóźnień użyjemy informacji, które hurtownia ma przed wykonaniem telefonu. Kolumna `opozniona\_60` posłuży nam do uczenia modelu i sprawdzenia jego wyników.
+# \- Do przewidywania opóźnień użyjemy informacji, które hurtownia ma przed wykonaniem telefonu. Kolumna `opozniona\\\\\\\_60` posłuży nam do uczenia modelu i sprawdzenia jego wyników.
 
 # 
 
@@ -42,9 +42,9 @@
 
 # 
 
-# 1\. Wczytamy `historia.csv` i `nowe\_faktury.csv`. W notebooku opiszemy, jakie problemy znaleźliśmy w danych i jak je rozwiązaliśmy.
+# 1\. Wczytamy `historia.csv` i `nowe\\\\\\\_faktury.csv`. W notebooku opiszemy, jakie problemy znaleźliśmy w danych i jak je rozwiązaliśmy.
 
-# 2\. Po oczyszczeniu historii policzymy liczbę faktur, procent faktur opóźnionych ponad 60 dni i sumę kwot w złotych. Wyniki zapiszemy w `wyniki/punkty\_kontrolne.json`.
+# 2\. Po oczyszczeniu historii policzymy liczbę faktur, procent faktur opóźnionych ponad 60 dni i sumę kwot w złotych. Wyniki zapiszemy w `wyniki/punkty\\\\\\\_kontrolne.json`.
 
 # 3\. Dla 8 wskazanych faktur wykonamy obliczenia w Excelu i porównamy je z wynikami z notebooka.
 
@@ -68,5 +68,7 @@
 
 # 
 
-# Ułożymy faktury od najwyższej do najniższej wartości telefonu i wybierzemy maksymalnie 150 faktur z wynikiem powyżej zera. Ich identyfikatory zapiszemy w kolumnie `id\_faktury` w pliku `wyniki/decyzja.csv`. Na końcu zsumujemy wartości telefonów dla wybranych faktur, żeby podać łączną szacowaną oszczędność.
+# Ułożymy faktury od najwyższej do najniższej wartości telefonu i wybierzemy maksymalnie 150 faktur z wynikiem powyżej zera. Ich identyfikatory zapiszemy w kolumnie `id\\\\\\\_faktury` w pliku `wyniki/decyzja.csv`. Na końcu zsumujemy wartości telefonów dla wybranych faktur, żeby podać łączną szacowaną oszczędność.
+
+
 
