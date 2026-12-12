@@ -6,7 +6,7 @@
 
 **Odpowiedź AI (skrót):** AI zasugerowało wybranie środowiska Python 3.13.5.
 
-**Jak sprawdziliśmy:** Podczas próby uruchomienia notebooka pojawił się komunikat o braku pakietu ipykernel. Próba instalacji pakietu również zakończyła się błędem z powodu braku modułu pip. Zmieniliśmy środowisko na Python 3.12.6, w którym notebook uruchomił się poprawnie.
+**Jak sprawdziłem:** Podczas próby uruchomienia notebooka pojawił się komunikat o braku pakietu ipykernel. Próba instalacji pakietu również zakończyła się błędem z powodu braku modułu pip. Zmieniliśmy środowisko na Python 3.12.6, w którym notebook uruchomił się poprawnie.
 
 **Decyzja:** Odrzucone – wykorzystaliśmy inne, działające środowisko Python.
 
@@ -20,7 +20,7 @@
 
 **Odpowiedź AI (skrót):** AI zaproponowało wykorzystanie funkcji `duplicated()`, parametru `subset` oraz `keep=False`. Wyjaśniło różnicę między powtarzającymi się całymi wierszami a powtarzającymi się identyfikatorami.
 
-**Jak sprawdziliśmy:** Uruchomiliśmy zaproponowane funkcje w notebooku. Otrzymaliśmy 120 powtórzeń całych wierszy, 120 powtórzeń identyfikatorów oraz 6000 unikalnych identyfikatorów faktur.
+**Jak sprawdziłem:** Uruchomiliśmy zaproponowane funkcje w notebooku. Otrzymaliśmy 120 powtórzeń całych wierszy, 120 powtórzeń identyfikatorów oraz 6000 unikalnych identyfikatorów faktur.
 
 **Decyzja:** Przyjęte.
 
@@ -34,7 +34,7 @@
 
 **Odpowiedź AI (skrót):** AI zaproponowało zastosowanie funkcji `drop_duplicates()`, która usuwa identyczne kopie wierszy, pozostawiając ich pierwsze wystąpienie.
 
-**Jak sprawdziliśmy:** Po wykonaniu operacji liczba wierszy zmniejszyła się z 6120 do 6000. Ponowne sprawdzenie funkcją `duplicated().sum()` zwróciło 0.
+**Jak sprawdziłem:** Po wykonaniu operacji liczba wierszy zmniejszyła się z 6120 do 6000. Ponowne sprawdzenie funkcją `duplicated().sum()` zwróciło 0.
 
 **Decyzja:** Przyjęte.
 
@@ -50,7 +50,7 @@ Jakie elementy zbioru danych powinniśmy zweryfikować przed rozpoczęciem wła�
 
 **Odpowiedź AI (skrót):** AI zaproponowało sprawdzenie struktury danych, brakujących wartości, typów kolumn, statystyk opisowych, spójności kategorii, unikalnych wartości oraz zgodności logicznej danych.
 
-**Jak sprawdziliśmy:** Przeprowadziliśmy kontrolę brakujących wartości oraz statystyk opisowych. Nie wykryliśmy braków ani wartości liczbowych wykraczających poza przyjęte logiczne zakresy. Zauważyliśmy jednak, że część proponowanych funkcji dostarczała informacji uzyskanych już podczas wczytywania danych.
+**Jak sprawdziłem:** Przeprowadziliśmy kontrolę brakujących wartości oraz statystyk opisowych. Nie wykryliśmy braków ani wartości liczbowych wykraczających poza przyjęte logiczne zakresy. Zauważyliśmy jednak, że część proponowanych funkcji dostarczała informacji uzyskanych już podczas wczytywania danych.
 
 **Decyzja:** Zmienione – ograniczyliśmy powtarzające się kontrole i zdecydowaliśmy się grupować powiązane operacje w jednej komórce.
 
@@ -64,7 +64,7 @@ Jakie elementy zbioru danych powinniśmy zweryfikować przed rozpoczęciem wła�
 
 **Odpowiedź AI (skrót):** AI zaproponowało grupowanie kodu według wykonywanych czynności, zamiast tworzenia osobnej komórki dla każdej linijki.
 
-**Jak sprawdziliśmy:** Podczas dalszej pracy zastosowaliśmy tę zasadę, między innymi umieszczając przeliczenie walut i kontrolę poprawności wyników w jednej komórce. Kod wykonał się prawidłowo.
+**Jak sprawdziłem:** Podczas dalszej pracy zastosowaliśmy tę zasadę, między innymi umieszczając przeliczenie walut i kontrolę poprawności wyników w jednej komórce. Kod wykonał się prawidłowo.
 
 **Decyzja:** Przyjęte.
 
@@ -78,7 +78,7 @@ Jakie elementy zbioru danych powinniśmy zweryfikować przed rozpoczęciem wła�
 
 **Odpowiedź AI (skrót):** AI przedstawiło możliwość wyczyszczenia wyników notebooka oraz przywrócenia jego wcześniejszej wersji za pomocą Git.
 
-**Jak sprawdziliśmy:** Ustaliliśmy identyfikator commita zawierającego pierwotny notebook. Po przywróceniu pliku ponownie rozpoczęliśmy analizę, zachowując pozostałe pliki projektu.
+**Jak sprawdziłem:** Ustaliliśmy identyfikator commita zawierającego pierwotny notebook. Po przywróceniu pliku ponownie rozpoczęliśmy analizę, zachowując pozostałe pliki projektu.
 
 **Decyzja:** Przyjęte.
 
@@ -92,7 +92,7 @@ Jakie elementy zbioru danych powinniśmy zweryfikować przed rozpoczęciem wła�
 
 **Odpowiedź AI (skrót):** AI wskazało, że handel i usługi powinny pozostać oddzielnymi kategoriami. Ujednolicać należy wyłącznie różne zapisy oznaczające tę samą branżę.
 
-**Jak sprawdziliśmy:** Porównaliśmy liczebności kategorii przed standaryzacją i po niej. Liczba różnych nazw branż zmniejszyła się z 11 do 6, natomiast liczba faktur pozostała bez zmian.
+**Jak sprawdziłem:** Porównaliśmy liczebności kategorii przed standaryzacją i po niej. Liczba różnych nazw branż zmniejszyła się z 11 do 6, natomiast liczba faktur pozostała bez zmian.
 
 **Decyzja:** Przyjęte.
 
@@ -109,6 +109,6 @@ Jak możemy sprawdzić występujące waluty, a następnie przeliczyć kwoty na P
 
 **Odpowiedź AI (skrót):** AI zaproponowało utworzenie dodatkowej kolumny `kwota_pln`, przeliczenie faktur w EUR po kursie 4,30 oraz pozostawienie oryginalnych wartości bez zmian.
 
-**Jak sprawdziliśmy:** Wykryliśmy 1216 faktur w EUR w zbiorze historycznym oraz 296 w zbiorze nowych faktur. Porównaliśmy przykładowe kwoty przed przeliczeniem i po nim, np. 752,10 EUR odpowiada 3234,03 PLN. Po przeliczeniu w kolumnie `kwota_pln` nie wystąpiły brakujące wartości.
+**Jak sprawdziłem:** Wykryliśmy 1216 faktur w EUR w zbiorze historycznym oraz 296 w zbiorze nowych faktur. Porównaliśmy przykładowe kwoty przed przeliczeniem i po nim, np. 752,10 EUR odpowiada 3234,03 PLN. Po przeliczeniu w kolumnie `kwota_pln` nie wystąpiły brakujące wartości.
 
 **Decyzja:** Zmienione – zastosowaliśmy alternatywne rozwiązanie wykorzystujące słownik kursów, funkcję `map()` i pętlę obsługującą oba zbiory danych. Dodaliśmy również kontrolę występowania nieobsługiwanych walut.
