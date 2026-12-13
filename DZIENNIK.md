@@ -23,3 +23,10 @@ Nagłówek wpisu to data w formacie RRRR-MM-DD.
 - Odkryliśmy: Spełniliśmy wymagania dotyczące liczby commitów, dni z commitami oraz liczby udokumentowanych konsultacji AI.
 - Problem / pytanie: Napotkaliśmy konflikt podczas scalania zmian z GitHuba i Codespaces. Rozwiązaliśmy go, zachowując kompletną wersję rejestru AI oraz poprawiając format nagłówków.
 - Następny krok: Przeprowadzenie analizy eksploracyjnej danych, weryfikacja hipotez oraz przygotowanie modelu predykcyjnego.
+
+## 2026-12-13
+
+- Zrobiliśmy: Rozpoczęliśmy sekcję 3. Analiza. Uruchomiliśmy notebook od początku (Restart & Run All) i dodaliśmy pierwszą komórkę EDA: liczebność klas zmiennej `opozniona_60`, porównanie kwot faktur opóźnionych i pozostałych oraz histogram kwot w PLN.
+- Odkryliśmy: Ponad 60 dni po terminie zapłacono 350 z 6000 faktur (5,83%), więc model „zawsze zapłaci” miałby trafność ok. 94% i sama trafność nie wystarczy do oceny modelu. Faktury opóźnione mają wyższą medianę kwoty (7522 zł wobec 5234 zł), a rozkład kwot jest silnie prawoskośny.
+- Problem / pytanie: Przy pierwszym uruchomieniu komórka pokazała 6120 faktur, ponieważ komórki wykonały się w złej kolejności i duplikaty nie zostały usunięte. Po Restart & Run All wynik był zgodny z punktami kontrolnymi. Zauważyliśmy też, że w kodzie branża IT ma nazwę `informatyka`, a w rachunku ręcznym `it`, i musimy zdecydować, jak to ujednolicić.
+- Następny krok: Weryfikacja hipotezy 1, czyli porównanie odsetka opóźnień w grupach klientów o różnej historii spóźnień.
