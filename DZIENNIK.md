@@ -37,3 +37,10 @@ Nagłówek wpisu to data w formacie RRRR-MM-DD.
 - **Odkryliśmy:** Model regresji logistycznej osiągnął ROC AUC na poziomie 0,7065. Spośród 1500 nowych faktur 1041 kwalifikuje się do opłacalnego kontaktu. Wybranie 150 faktur według oczekiwanej oszczędności daje korzyść netto wynoszącą 139 613,43 zł, czyli o 35 447,52 zł więcej niż strategia oparta wyłącznie na prawdopodobieństwie opóźnienia.
 - **Problem / pytanie:** Model przy domyślnym progu klasyfikacji 0,5 nie rozpoznał żadnej opóźnionej faktury w zbiorze testowym. Po analizie rozkładu prawdopodobieństw zdecydowaliśmy się wykorzystać model do tworzenia rankingu faktur zamiast klasyfikowania ich na dwie grupy. Musimy uwzględnić to ograniczenie przy interpretacji wyników.
 - **Następny krok:** Weryfikacja hipotez H1 i H2, opisanie ograniczeń analizy, uzupełnienie części opisowej notebooka. Na zakończenie sprawdzimy kompletność projektu i wykonamy Restart & Run All.
+
+## 2026-12-15
+
+- Zrobiliśmy: Uzupełniliśmy sekcję 5. Ograniczenia, dodaliśmy weryfikację hipotez H1 i H2 w sekcji 3 i przenieśliśmy komórkę z rozkładem prawdopodobieństw pod komórkę z metrykami. Uruchomiliśmy cały notebook od początku (Restart & Run All) bez błędów.
+- Odkryliśmy: Odsetek faktur opóźnionych ponad 60 dni rośnie z historią spóźnień klienta (od 2,81% do 11,27% między skrajnymi kwartylami), a budownictwo wyraźnie odstaje od innych branż (12,64% wobec 3,62–5,47%).
+- Problem / pytanie: Pobranie zmian z GitHuba zablokowały lokalne wyniki komórek; po sprawdzeniu, że kod się nie różni, odrzuciliśmy lokalne wyniki i pobraliśmy wersję zespołu. Usunęliśmy też zdublowaną komórkę sekcji 5 i poprawiliśmy kolejność komórek, która powodowałaby błąd przy uruchomieniu od początku.
+- Następny krok: Uzupełnienie rejestru AI o dzisiejsze konsultacje i przygotowanie do obrony, zaczynając od rachunku ręcznego.
