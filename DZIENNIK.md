@@ -44,3 +44,10 @@ Nagłówek wpisu to data w formacie RRRR-MM-DD.
 - Odkryliśmy: Odsetek faktur opóźnionych ponad 60 dni rośnie z historią spóźnień klienta (od 2,81% do 11,27% między skrajnymi kwartylami), a budownictwo wyraźnie odstaje od innych branż (12,64% wobec 3,62–5,47%).
 - Problem / pytanie: Pobranie zmian z GitHuba zablokowały lokalne wyniki komórek; po sprawdzeniu, że kod się nie różni, odrzuciliśmy lokalne wyniki i pobraliśmy wersję zespołu. Usunęliśmy też zdublowaną komórkę sekcji 5 i poprawiliśmy kolejność komórek, która powodowałaby błąd przy uruchomieniu od początku.
 - Następny krok: Uzupełnienie rejestru AI o dzisiejsze konsultacje i przygotowanie do obrony, zaczynając od rachunku ręcznego.
+
+## 2026-12-16
+
+- Zrobiliśmy: Przeprowadziliśmy końcowy przegląd notebooka. Uzupełniliśmy opis pytania biznesowego, wykorzystywanych danych i znaczenia kolumn. Dodaliśmy kontrolę duplikatów nowych faktur oraz uzasadnienie ujednolicenia nazw branż. Poprawiliśmy rachunek ręczny i usunęliśmy pozostałości instrukcji z szablonu notebooka.
+- Odkryliśmy: Wszystkie trzy hipotezy zostały zweryfikowane, a skrypt kontrolny potwierdził spełnienie warunków dopuszczenia do obrony. Na moment kontroli repozytorium zawierało 22 commity wykonane w ciągu 7 różnych dni.
+- Problem / pytanie: Wykryliśmy niespójność nazwy branży informatycznej między rachunkiem ręcznym a notebookiem oraz braki w części opisowej. Poprawiliśmy te elementy bez zmiany modelu i wyników analizy.
+- Następny krok: Uzupełnienie rejestru AI, wykonanie końcowego Restart & Run All, sprawdzenie kompletności repozytorium, zapisanie zmian na GitHubie oraz przygotowanie do obrony projektu.
